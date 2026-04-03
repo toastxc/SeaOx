@@ -1,0 +1,28 @@
+#services:
+#
+#  database:
+#    env_file: "webapp.env"
+#    image: 'postgres:latest'
+#
+#    ports:
+#      - 5432:5432
+#
+#    environment:
+#      POSTGRES_USER: username
+#      POSTGRES_PASSWORD: password
+#      POSTGRES_DB: default_database
+
+services:
+
+  database:
+    env_file: ".env"
+    container_name: "postgres"
+    image: 'postgres:latest'
+
+    ports:
+      - ${DB_PORT}:5432
+
+    environment:
+      POSTGRES_USER: ${DB_USERNAME}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: ${DB_SELECTED}
