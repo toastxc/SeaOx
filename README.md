@@ -1,5 +1,5 @@
 # SeaOx
-Batteries included Dioxus & sea-orm fullstack framework
+Batteries included Rust MVC framework
 
 ### start from template
 ```bash
