@@ -4,10 +4,5 @@ name = "dioxgres"
 version = "0.1.0"
 
 [workspace]
-members = [
-    ".",
-    "migration",
-    "app",
-    "entity", "app",
-]
+members = [".", "database", "entity", "app"]
 default-members = ["app"]
